@@ -7,7 +7,7 @@
 * Support filesystem path to layer in `flyingcloud.yaml`
 * Provide a YAML mechanism for passing parameters to remote layers
 * Support `maintainer` and other Dockerfile keywords.
-* Support [labels](https://blog.codeship.com/increasing-resource-efficiency-microscaling/)
+* Support [labels](https://blog.codeship.com/increasing-resource-efficiency-microscaling/) as [metadata](https://blog.codeship.com/container-image-immutability-power-metadata/)
 * Allow Docker to run as non-root: http://askubuntu.com/questions/477551/how-can-i-use-docker-without-sudo
 
 ## Build Improvements
