@@ -12,6 +12,7 @@
 
 ## Build Improvements
 * I talked to "jag" from the [Ansible Container](https://github.com/ansible/ansible-container) team at DockerCon. He said that they install build-time tools in a mounted volume, so that they don't appear in the final image, which reduces image size and attack surface. It's possible that FlyingCloud could achieve this by using [Docker in Docker](https://github.com/jpetazzo/dind): install the build tools in one container, then use that container to host and build the target container. Both the build and target containers then need to be pushed to repositories, so that they can be reused by higher layers.
+* See also Glyph's [Deploying Python Applications with Docker](https://glyph.twistedmatrix.com/2015/03/docker-deploy-double-dutch.html), where he creates a *builder* container, which emits Python wheels, and the *application* container separately.
 
 ## Miscellaneous
 * Port to Windows
